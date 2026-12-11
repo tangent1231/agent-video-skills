@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="高二商業資訊營銷短片參考。九個 Agent 影片製作 Skill、公開影片 Demo、PC1889 紙藝片段和學生提示詞。">
+  <meta name="description" content="高二商業資訊營銷短片參考。九個 Agent 影片製作 Skill、公開影片 Demo、五個 YouTube 案例、PC1889 紙藝片段和學生提示詞。">
   <meta name="theme-color" content="#132725">
   <title>用 Agent 做營銷短片｜高二商業資訊</title>
   <style>
@@ -86,6 +86,14 @@
     .product { --tone: #4775a6; --group: #2c587d; }
     .edit { --tone: #846eb4; --group: #624e88; }
     .data { --tone: #5a8c61; --group: #3c6644; }
+    .video-cases { padding-block: 38px 48px; border-top: 1px solid var(--rule); }
+    .case-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; gap: 0 30px; margin: 0; padding: 0; }
+    .case { border-top: 1px solid var(--rule); padding-block: 14px; break-inside: avoid; }
+    .case h3 { font-size: 1.18rem; line-height: 1.35; margin: 4px 0 6px; }
+    .case a { text-underline-offset: .2em; }
+    .case a:hover { color: #31533e; }
+    .case p { margin: 0; color: var(--muted); }
+    .case .case-meta { font-size: .86rem; }
     .prompt-section { background: #e9eee1; border-block: 1px solid #d8ded4; }
     .prompt-layout { display: grid; grid-template-columns: .64fr 1.36fr; align-items: start; gap: clamp(28px,5vw,71px); padding-block: 48px; }
     .prompt-intro { max-width: 31ch; }
@@ -111,7 +119,7 @@
     }
     @media (max-width: 690px) {
       .wrap { width: calc(100% - 36px); }
-      .masthead { min-height: 62px; gap: 12px; }
+      .masthead { min-height: 62px; gap: 8px 12px; flex-wrap: wrap; padding-block: 10px; }
       .brand { font-size: 13px; gap: 7px; letter-spacing: 0; white-space: nowrap; }
       .brand-mark { width: 24px; height: 24px; }
       nav { gap: 13px; }
@@ -119,7 +127,8 @@
       .hero { grid-template-columns: 1fr; padding-block: 36px 28px; gap: 28px; }
       .hero h1 { font-size: clamp(2.5rem,11vw,4.1rem); margin-bottom: 14px; }
       .hero p { margin-bottom: 19px; }
-      .catalog { padding-block: 34px; }
+      .catalog, .video-cases { padding-block: 34px; }
+      .case-list { grid-template-columns: 1fr; }
       .skills, .prompt-layout, .fields { grid-template-columns: 1fr; }
       .skill .use { min-height: 0; }
       .prompt-layout { padding-block: 36px; }
@@ -149,6 +158,7 @@
       <div class="brand"><div class="brand-mark" aria-hidden="true"></div>高二 商業資訊</div>
       <nav aria-label="頁面導覽">
         <a href="#skills">Skill 與 Demo</a>
+        <a href="#youtube">影片案例</a>
         <a href="#prompt">學生提示詞</a>
       </nav>
     </div>
@@ -275,6 +285,41 @@
           <div class="card-end"><a class="source" href="https://github.com/habibtalib/claude-motion-promo-skill" target="_blank" rel="noopener">原作者 Skill</a><button class="pick" type="button" data-skill="motionpromo">用這個 Skill</button></div>
         </article>
       </div>
+    </section>
+    <section class="wrap video-cases" id="youtube" aria-labelledby="youtube-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="youtube-title">YouTube 影片案例</h2>
+          <p>點擊片名觀看。兩個產品廣告案例會跳到影片的示範段落。</p>
+        </div>
+      </div>
+      <ul class="case-list">
+          <li class="case">
+            <p class="case-meta">成片 · 約 276 萬次觀看</p>
+            <h3><a href="https://www.youtube.com/watch?v=3TNpOD6bov8" target="_blank" rel="noopener">《LGTM》音樂影片</a></h3>
+            <p>歌曲由 Suno 生成，Claude 以程式製作動畫。留意副歌怎樣重複「LGTM」，讓觀眾記住這句話。</p>
+          </li>
+          <li class="case">
+            <p class="case-meta">成片 · 約 35 萬次觀看</p>
+            <h3><a href="https://www.youtube.com/watch?v=tKrVYOUvrtA" target="_blank" rel="noopener">《The End of the Show》故事型音樂影片</a></h3>
+            <p>運用 Suno、Claude Code 和 Remotion 製作。留意場景怎樣隨着歌曲變化，把故事往下推進。</p>
+          </li>
+          <li class="case">
+            <p class="case-meta">製作示範 · 05:25</p>
+            <h3><a href="https://www.youtube.com/watch?v=6_rCyryA6hg&amp;t=325s" target="_blank" rel="noopener">Clipwise 產品廣告</a></h3>
+            <p>用 Claude Code 和 Remotion 製作 30 秒廣告。看它怎樣用操作畫面講清楚產品的賣點。</p>
+          </li>
+          <li class="case">
+            <p class="case-meta">製作示範 · 06:06</p>
+            <h3><a href="https://www.youtube.com/watch?v=zwSZenzc6nc&amp;t=366s" target="_blank" rel="noopener">AgentMail 品牌宣傳片</a></h3>
+            <p>用 Codex 和 HyperFrames 製作。看它怎樣把靜態軟件介面變成可用於宣傳的動態畫面。</p>
+          </li>
+          <li class="case">
+            <p class="case-meta">成片 · 約 38 秒</p>
+            <h3><a href="https://www.youtube.com/watch?v=gcVvRM_P3SM" target="_blank" rel="noopener">video-shotcraft 產品短片</a></h3>
+            <p>用 Claude Code 搭配 video-shotcraft 製作。留意標題出現、產品特寫和音效轉場的時機。</p>
+          </li>
+      </ul>
     </section>
     <section class="prompt-section" id="prompt" aria-labelledby="prompt-title">
       <div class="wrap prompt-layout">
